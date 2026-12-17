@@ -1,0 +1,27 @@
+{
+  "name": "テストケイカク｜生徒が立てるテスト勉強の計画",
+  "short_name": "テストケイカク",
+  "description": "先生：テスト名・テスト日・教科と範囲・計画をはじめる日を入れて、生徒用リンク（QR）を配ります。生徒（自分の端末に保存）：目標点（教科ごと）→ 日ごとに「教科・やること・分」を入れて計画表に。「おすすめ配分」ボタンで、目標と前回の点の差が大",
+  "id": "/test-keikaku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
